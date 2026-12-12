@@ -4,37 +4,37 @@
 
 ## About me
 
-I'm **Youssef Berrissoul**, a final-year engineering student in Cybersecurity and Digital Trust at **ENSIASD Taroudant**, Morocco. I started out building applications. Today, I’m just as interested in what happens after they ship.
+I'm **Youssef Berrissoul**, a final-year Cybersecurity and Digital Trust engineering student at **ENSIASD Taroudant**, Morocco.
 
-I build tools for software security and test network defenses in virtual labs. My projects also explore how search and simulation can solve everyday problems.
+I started out building applications. At **Nestlé**, I built a chatbot to help employees find HR answers. At **SRM-FM**, I wanted to know which security risks travel with an application when it ships, from the libraries in the repository to the packages in the container.
 
 ## Selected projects
 
-<img src="./work2.svg" width="100%" alt="NEXORA · Software supply chain security · GitHub, OSV, NVD and Trivy">
+<picture><source media="(max-width: 760px)" srcset="./work2-mobile.svg"><img src="./work2.svg" width="100%" alt="NEXORA · Software supply chain security · GitHub · OSV · NVD · Trivy"></picture>
 
-I built **NEXORA** at SRM-FM to help developers see which parts of an application need attention, from its GitHub repository to its Docker image.
+I built **NEXORA** to give developers a single audit of a GitHub repository and its Docker image.
 
-- **Dependencies** — NEXORA inventories packages and versions, flags outdated components and checks OSV and NVD for known vulnerabilities. An outdated package may have no reported vulnerability.
-- **Docker images** — It uses Trivy to identify vulnerabilities in operating system packages inside the image.
-- **Audit report** — It brings the findings together in a PDF with a security score out of 100 and recommendations for remediation.
+- **Dependencies** — NEXORA inventories packages and versions, then checks OSV and NVD for known vulnerabilities. It distinguishes an outdated component from one with a reported vulnerability.
+- **Containers** — Trivy checks the operating system packages inside the Docker image for known vulnerabilities.
+- **Findings** — A PDF report brings both scans together with a security score out of 100 and recommended fixes.
 
-<a href="https://github.com/YoussefBerrissoul1/M352-G1-Isolation-Durcissement-multiVM"><img src="./work0.svg" width="100%" alt="Multi-VM security lab · Infrastructure · pfSense · Wazuh · Debian"></a>
+<a href="https://github.com/YoussefBerrissoul1/M352-G1-Isolation-Durcissement-multiVM"><picture><source media="(max-width: 760px)" srcset="./work0-mobile.svg"><img src="./work0.svg" width="100%" alt="Multi-VM security lab · Infrastructure hardening · pfSense · Wazuh · Debian"></picture></a>
 
-Our team isolated six virtual machines across four network zones and measured the effect of Debian hardening.
+Our team isolated **six virtual machines across four network zones** and documented ten tests. We ran the same CIS audit before and after hardening Debian 12. The database server showed the largest gain, up **20 percentage points**.
 
-<img src="./metrics.svg" width="100%" alt="M352 Debian hardening. CIS checks passed before and after hardening. Web 43% to 50%, Application 44% to 50%, Database 44% to 64%.">
+<a href="https://github.com/YoussefBerrissoul1/M352-G1-Isolation-Durcissement-multiVM/blob/main/rapport/Rapport_Final_M352_G1_Isolation_Durcissement_multiVM.pdf"><picture><source media="(max-width: 760px)" srcset="./metrics-mobile.svg"><img src="./metrics.svg" width="100%" alt="M352 · CIS pass rates before and after hardening. Web 43% to 50%, Application 44% to 50%, Database 44% to 64%."></picture></a>
 
-<a href="https://github.com/YoussefBerrissoul1/NetGuard-ML"><img src="./work1.svg" width="100%" alt="NetGuard-ML · Network detection · Python · pandas · scikit-learn"></a>
+<a href="https://github.com/YoussefBerrissoul1/NetGuard-ML"><picture><source media="(max-width: 760px)" srcset="./work1-mobile.svg"><img src="./work1.svg" width="100%" alt="NetGuard-ML · Network intrusion detection · Python · pandas · scikit-learn"></picture></a>
 
-I trained and compared classifiers to distinguish normal network traffic from intrusions on NSL-KDD.
+I compared logistic regression and random forests on NSL-KDD traffic. The notebooks use a confusion matrix to show which attacks went undetected and which normal connections triggered false alarms.
 
-<img src="./work3.svg" width="100%" alt="HR chatbot · HR support · Python · Flask · TF-IDF">
+<picture><source media="(max-width: 760px)" srcset="./work3-mobile.svg"><img src="./work3.svg" width="100%" alt="HR chatbot · Employee support · Python · Flask · TF-IDF"></picture>
 
-I built a chatbot at Nestlé that matches employee questions to HR answers using text similarity.
+At Nestlé, I built a chatbot that helps employees find HR answers in their own words. It ranks candidate answers using TF-IDF and cosine similarity.
 
-<a href="https://github.com/YoussefBerrissoul1/Electric_Elevator"><img src="./work4.svg" width="100%" alt="Electric Elevator · C# · Windows Forms"></a>
+<a href="https://github.com/YoussefBerrissoul1/Electric_Elevator"><picture><source media="(max-width: 760px)" srcset="./work4-mobile.svg"><img src="./work4.svg" width="100%" alt="Electric Elevator · Desktop simulation · C# · Windows Forms"></picture></a>
 
-I built a C# elevator simulator that queues floor requests and handles simultaneous calls.
+I built a simulator to explore how an elevator handles several calls at once. It queues floor requests and shows the cabin moving between stops.
 
 <details>
 <summary>More projects</summary>

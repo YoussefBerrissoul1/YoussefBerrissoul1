@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="155" viewBox="0 0 620 155">
+<defs>
+<linearGradient id="bg" x2="1" y2=".6"><stop stop-color="#201831"/><stop offset=".65" stop-color="#100f1c"/><stop offset="1" stop-color="#1b1330"/></linearGradient>
+<linearGradient id="ink" x2="1" y2=".55"><stop stop-color="#a399ff"/><stop offset="1" stop-color="#f0a3f7"/></linearGradient>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.1" fill="#cfa7ff" opacity=".23"/></pattern>
+</defs>
+<rect x="1" y="1" width="618" height="153" rx="16" stroke="#483963" stroke-width="2" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(29 39) scale(1.28)" fill="none" stroke="#ccaaff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 1l13 7v15l-13 8-13-8V8zM3 8l13 8 13-8M16 16v15M10 5l13 7"/></g><text x="91" y="56" font-size="36" fill="#fff" font-weight="700" text-anchor="start">NEXORA</text><text x="92" y="89" font-size="26" fill="#dbbdff" font-weight="400" text-anchor="start">Software supply chain security</text>
+<text x="92" y="129" font-size="25" fill="#ded9ef" font-weight="400" text-anchor="start">GitHub · OSV · NVD · Trivy</text><rect x="445" y="9" width="164" height="137" fill="url(#grid)"/><g transform="translate(468 31.5)" stroke="url(#ink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M4 36l28-15 28 15v31L32 82 4 67zM4 36l28 15 28-15M32 51v31M60 36l29-15 28 15v31L89 82 60 67M60 36l29 15 28-15M89 51v31M32 21L60 6l29 15M60 6v30"/><path d="M4 36l28-15 28 15-28 15zM60 36l29 15v31L60 67z" fill="#b28bff" fill-opacity=".32"/></g>
+</g></svg>
