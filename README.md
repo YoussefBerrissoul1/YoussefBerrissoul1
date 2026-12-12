@@ -1,12 +1,12 @@
 <a href="https://youssef-berrissoul-portfolio.netlify.app/"><img src="./overview.svg" width="100%" alt="Youssef Berrissoul · Cybersecurity and Digital Trust · Morocco"></a>
 
-<p align="center"><a href="https://youssef-berrissoul-portfolio.netlify.app/"><img width="24%" src="./Portfolio.svg" alt="Portfolio"></a> <a href="https://linkedin.com/in/youssef-berrissoul"><img width="24%" src="./LinkedIn.svg" alt="LinkedIn"></a> <a href="https://linktr.ee/YoussefBerrissoul"><img width="24%" src="./Linktree.svg" alt="Linktree"></a> <a href="mailto:youssef.berrissoul1@gmail.com"><img width="24%" src="./Email.svg" alt="Email"></a> </p>
+<p align="center"><a href="https://youssef-berrissoul-portfolio.netlify.app/"><picture><source media="(max-width: 809px)" srcset="./Portfolio-mobile.svg"><img src="./Portfolio.svg" alt="Portfolio"></picture></a> <a href="https://linkedin.com/in/youssef-berrissoul"><picture><source media="(max-width: 809px)" srcset="./LinkedIn-mobile.svg"><img src="./LinkedIn.svg" alt="LinkedIn"></picture></a> <a href="https://linktr.ee/YoussefBerrissoul"><picture><source media="(max-width: 809px)" srcset="./Linktree-mobile.svg"><img src="./Linktree.svg" alt="Linktree"></picture></a> <a href="mailto:youssef.berrissoul1@gmail.com"><picture><source media="(max-width: 809px)" srcset="./Email-mobile.svg"><img src="./Email.svg" alt="Email"></picture></a> </p>
 
 ## About me
 
 I'm **Youssef Berrissoul**, a final-year Cybersecurity and Digital Trust engineering student at **ENSIASD Taroudant**, Morocco.
 
-I started out building applications. At **Nestlé**, I built a chatbot to help employees find HR answers. At **SRM-FM**, I wanted to know which security risks travel with an application when it ships, from the libraries in the repository to the packages in the container.
+I started out building applications. At **SRM-FM**, I wanted to know which security risks travel with an application when it ships, from the libraries in the repository to the packages in the container.
 
 ## Selected projects
 
@@ -26,20 +26,19 @@ Our team isolated **six virtual machines across four network zones** and documen
 
 <a href="https://github.com/YoussefBerrissoul1/NetGuard-ML"><picture><source media="(max-width: 760px)" srcset="./work1-mobile.svg"><img src="./work1.svg" width="100%" alt="NetGuard-ML · Network intrusion detection · Python · pandas · scikit-learn"></picture></a>
 
-I compared logistic regression and random forests on NSL-KDD traffic. The notebooks use a confusion matrix to show which attacks went undetected and which normal connections triggered false alarms.
+I compared three classifiers on NSL-KDD. On **KDDTest+**, Random Forest detected **62.29%** of attacks (recall). **96.79%** of its alerts corresponded to attacks (precision).
 
-<picture><source media="(max-width: 760px)" srcset="./work3-mobile.svg"><img src="./work3.svg" width="100%" alt="HR chatbot · Employee support · Python · Flask · TF-IDF"></picture>
+<picture><source media="(max-width: 760px)" srcset="./work3-mobile.svg"><img src="./work3.svg" width="100%" alt="HR chatbot · HR FAQ matching · Python · Flask · TF-IDF · Cosine similarity"></picture>
 
-At Nestlé, I built a chatbot that helps employees find HR answers in their own words. It ranks candidate answers using TF-IDF and cosine similarity.
+At Nestlé, I built a Flask API that compares an employee’s question with HR FAQ questions using TF-IDF and cosine similarity, then retrieves the answer linked to the closest match.
+
+<details>
+<summary>More projects</summary>
 
 <a href="https://github.com/YoussefBerrissoul1/Electric_Elevator"><picture><source media="(max-width: 760px)" srcset="./work4-mobile.svg"><img src="./work4.svg" width="100%" alt="Electric Elevator · Desktop simulation · C# · Windows Forms"></picture></a>
 
 I built a simulator to explore how an elevator handles several calls at once. It queues floor requests and shows the cabin moving between stops.
 
-<details>
-<summary>More projects</summary>
-
-- [FezCity](https://github.com/YoussefBerrissoul1/FezCity_FullApps) — A web app for exploring accommodation and booking options in Fez.
 - [Student Management](https://github.com/YoussefBerrissoul1/Node-JS-Student_management_System_LastVersion) — A Node.js API for creating, viewing, updating and deleting student records.
 
 </details>
