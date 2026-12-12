@@ -1,33 +1,30 @@
-<a href="https://youssef-berrissoul-portfolio.netlify.app/"><img src="./overview.svg" width="100%" alt="Youssef Berrissoul · Cybersecurity and Digital Trust · Fès, Morocco"></a>
+<a href="https://youssef-berrissoul-portfolio.netlify.app/"><img src="./overview.svg" width="100%" alt="Youssef Berrissoul · Cybersecurity and Digital Trust · Morocco"></a>
 
-[**Portfolio ↗**](https://youssef-berrissoul-portfolio.netlify.app/)　 /　 [LinkedIn ↗](https://linkedin.com/in/youssef-berrissoul)　 /　 [Email ↗](mailto:youssef.berrissoul1@gmail.com)
+<p align="center"><a href="https://youssef-berrissoul-portfolio.netlify.app/"><img width="32%" src="./Portfolio.svg" alt="Portfolio"></a> <a href="https://linkedin.com/in/youssef-berrissoul"><img width="32%" src="./LinkedIn.svg" alt="LinkedIn"></a> <a href="mailto:youssef.berrissoul1@gmail.com"><img width="32%" src="./Email.svg" alt="Email"></a> </p>
 
-I'm a final-year engineering student at **ENSIASD Taroudant**. I build security tools and test them in labs. One question runs through my work — how do we know a security control actually works?
+## About me
 
-I'm looking for a **4–6 month cybersecurity internship starting February 2027** in Morocco.
+I'm **Youssef Berrissoul**, a final-year engineering student in Cybersecurity and Digital Trust at **ENSIASD Taroudant**, Morocco. I started out building applications. Today, I’m just as interested in what happens after they ship.
 
-## Selected work
+At **Nestlé**, I built a search tool for employees with HR questions. At **SRM-FM**, I worked on software supply chain security. In my own labs, I use network traffic and audit results to check whether the changes I make actually improve security.
 
-**[01　Multi-VM security lab ↗](https://github.com/YoussefBerrissoul1/M352-G1-Isolation-Durcissement-multiVM)**　 ·　 Infrastructure security
+<img src="./metrics.svg" width="100%" alt="91 GitHub contributions from December 7, 2025 to December 12, 2026. CIS checks passed after hardening increased from 43% to 50% on web, 44% to 50% on application and 44% to 64% on database.">
 
-Our team split six virtual machines across four network zones. We documented ten tests and compared CIS audit results before and after hardening Debian 12.
+## Selected projects
 
-`pfSense` `Wazuh` `Debian` `SSH`
+<a href="https://github.com/YoussefBerrissoul1/M352-G1-Isolation-Durcissement-multiVM"><img src="./work0.svg" width="100%" alt="Multi-VM security lab · Infrastructure · pfSense · Wazuh · Debian"></a>
 
-**[02　NetGuard-ML ↗](https://github.com/YoussefBerrissoul1/NetGuard-ML)**　 ·　 Intrusion detection
+Our team isolated six virtual machines across four network zones. We ran ten tests and compared CIS audit results before and after hardening each server.
 
-I trained and evaluated classifiers on NSL-KDD network traffic. The notebooks follow the data from raw records to a simulated deployment.
+<a href="https://github.com/YoussefBerrissoul1/NetGuard-ML"><img src="./work1.svg" width="100%" alt="NetGuard-ML · Network detection · Python · pandas · scikit-learn"></a>
 
-`Python` `pandas` `scikit-learn`
+I trained classifiers to distinguish normal network traffic from intrusions. The notebooks walk through the NSL-KDD dataset, model evaluation and a simulated deployment.
 
-**[03　NEXORA ↗](https://youssef-berrissoul-portfolio.netlify.app/#projects)**　 ·　 Software supply chain
+<a href="https://youssef-berrissoul-portfolio.netlify.app/#projects"><img src="./work2.svg" width="100%" alt="NEXORA · Supply chain · GitHub API · SBOM · Docker"></a>
 
-I built NEXORA to help developers review dependencies and Docker images together. It combines vulnerability findings in a report with a security score.
+I built a dashboard that brings dependency and Docker image findings into one report. Developers can trace a security score back to the affected components.
 
-`GitHub API` `SBOM` `Docker`
+<a href="https://github.com/YoussefBerrissoul1/nestle-chatbot-app-v2"><img src="./work3.svg" width="100%" alt="HR chatbot · Semantic search · Python · Sentence-BERT · FAISS"></a>
 
-## Beyond security
+I built a tool that matches employee questions to HR answers by meaning. When the closest match falls below a confidence threshold, the chatbot uses a fallback response.
 
-At **Nestlé**, I built an [HR chatbot](https://github.com/YoussefBerrissoul1/nestle-chatbot-app-v2) that matches employee questions to answers by meaning. When the match is weak, it falls back to a predefined response.
-
-`Python` `Sentence-BERT` `FAISS`
